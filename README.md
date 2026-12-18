@@ -3,8 +3,12 @@
  <div align=center> <br> <img src="https://graphic.neocities.org/Tumblr_l_440493248585765.gif">  
 
 <div align=center> <details> <summary>rewards</summary><a href="https://github.com/PonyTown-collective">@PonyTown-collective</a></details> 
-<div align=center> <details> <summary>++</summary><b>18</b> yrs old, hockey fanatic, -17 iwc (dni pref)</details> 
-<div align=center> <details> <summary>(˶ᵔ ᵕ ᵔ˶)</summary> <a href="https://github.com/opioiid">ko</a> <a href="https://github.com/minedai">leon</a> <a href="https://github.com/denguemon">jackie</a> <a href="https://github.com/phiIemon">matt</a> <a href="https://github.com/B-e-e-d-z">bee</a> <a href="https://github.com/itazura-tenshi">light</a> <a href="https://github.com/livingforest">hilda</a> + following  </details> 
+ 
+ <div align=center> <details> <summary>links</summary> <a href="https://dsm5.atabook.org/"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvb7xuGXT6YKzCqTP7jz4Lp-vPq8elrxiJuUYqc3Ns1A&s" height=20> </a></details> 
+
+<div align=center> <details> <summary>++</summary><b>18</b> yrs old, hockey fanatic, -17 iwc (dni pref)</details>
+
+<div align=center> <details> <summary>allies</summary> <b><a href="https://github.com/opioiid">ko</a></b> <a href="https://github.com/minedai">leon</a> <a href="https://github.com/denguemon">jackie</a> <b><a href="https://github.com/phiIemon">matt</a></b> <a href="https://github.com/B-e-e-d-z">bee</a> <b><a href="https://github.com/itazura-tenshi">light</a></b> <a href="https://github.com/livingforest">hilda</a> + green names  </details> 
  
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
