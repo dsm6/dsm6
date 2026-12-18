@@ -4,7 +4,7 @@
 
 <div align=center> <details> <summary>rewards</summary><a href="https://github.com/PonyTown-collective">@PonyTown-collective</a></details> 
 <div align=center> <details> <summary>++</summary><b>18</b> yrs old, hockey fanatic, -17 iwc (dni pref)</details> 
-<div align=center> <details> <summary>(˶ᵔ ᵕ ᵔ˶)</summary> <a href="https://github.com/opioiid">ko</a> <a href="https://github.com/minedai">leon</a> <a href="https://github.com/phiIemon">matt</a> <a href="https://github.com/B-e-e-d-z">bee</a> <a href="https://github.com/itazura-tenshi">light</a> <a href="https://github.com/livingforest">hilda</a> + following  </details> 
+<div align=center> <details> <summary>(˶ᵔ ᵕ ᵔ˶)</summary> <a href="https://github.com/opioiid">ko</a> <a href="https://github.com/minedai">leon</a> <a href="https://github.com/denguemon">jackie</a> <a href="https://github.com/phiIemon">matt</a> <a href="https://github.com/B-e-e-d-z">bee</a> <a href="https://github.com/itazura-tenshi">light</a> <a href="https://github.com/livingforest">hilda</a> + following  </details> 
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
