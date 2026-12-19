@@ -4,7 +4,7 @@
 
 <div align=center> <details> <summary>rewards</summary><a href="https://github.com/PonyTown-collective">@PonyTown-collective</a></details> 
  
- <div align=center> <details> <summary>links</summary> <a href="https://dsm5.atabook.org/"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvb7xuGXT6YKzCqTP7jz4Lp-vPq8elrxiJuUYqc3Ns1A&s" height=20> </a></details> 
+ <div align=center> <details> <summary>links</summary> <a href="https://dsm5.atabook.org/"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvb7xuGXT6YKzCqTP7jz4Lp-vPq8elrxiJuUYqc3Ns1A&s" height=20> </a> <br> <a href="https://decomytree.net/t/Um5fS7"> <img src="https://files.catbox.moe/4lr2rd.png" height=22> </a></details> 
 
 <div align=center> <details> <summary>++</summary><b>18</b> yrs old, hockey fanatic, -17 iwc (dni pref)</details>
 
