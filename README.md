@@ -8,7 +8,7 @@
 
 <div align=center> <details> <summary>++</summary><b>18</b> yrs old, hockey fanatic, -17 iwc (dni pref)</details>
 
-<div align=center> <details> <summary>allies</summary> <b><a href="https://github.com/opioiid">ko</a></b> <a href="https://github.com/minedai">leon</a> <a href="https://github.com/denguemon">jackie</a> <b><a href="https://github.com/phiIemon">matt</a></b> <a href="https://github.com/B-e-e-d-z">bee</a> <b><a href="https://github.com/itazura-tenshi">light</a></b> <a href="https://github.com/livingforest">hilda</a> + green names  </details> 
+<div align=center> <details> <summary>allies</summary> <b><a href="https://github.com/opioiid">ko</a></b> <a href="https://github.com/denguemon">jackie</a> <b><a href="https://github.com/phiIemon">matt</a></b> <a href="https://github.com/B-e-e-d-z">bee</a> <b><a href="https://github.com/itazura-tenshi">light</a></b> <a href="https://github.com/livingforest">hilda</a> + green names  </details> 
  
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
